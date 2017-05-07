@@ -1,5 +1,5 @@
 # Entry-Point
-In libgdx you would use `ApplicationListener`/`ApplicationAdapter` as entry-point. When using gdx-surface you should use `BaseApplication` instead. `BaseApplication` implements ApplicationListener and is the base of the screen feature (more on this later). Below is an a example for an implementation of `BaseApplication`.
+In libgdx you would use `ApplicationListener`/`ApplicationAdapter` as entry-point. When using gdx-surface you should use `BaseApplication` instead. `BaseApplication` implements ApplicationListener and is the base of the screen feature (more on this later). Below is an a example implementation of `BaseApplication`.
 ```java
 public class YourApp extends BaseApplication {
 
