@@ -50,12 +50,12 @@ public class YourApp extends BaseApplication {
 
     @Override
     public void resize(int width, int height) {
-        // as ApplicationListener#resize(w, h)
+        // ApplicationListener#resize(w, h)
     }
 
     @Override
     public void dispose() {
-        // as ApplicationListener#dispose()
+        // ApplicationListener#dispose()
     }
 
 }
