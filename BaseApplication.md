@@ -1,0 +1,1 @@
+The `BaseApplication` is the entry-point of framework. Every game should have a class extending it. Basically it's a implementation of libgdx's `ApplicationListener`. In the following section we will explain the important methods of BaseApplication.
