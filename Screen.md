@@ -1,1 +1,9 @@
-p
+A Screen is meant to portray a specific state of the app. For example the options menu is a screen. But technically the class `Screen` acts much more like a intermediary between the actual app and the content. As a result the `Content` class is very much independent from the underlying layers. 
+Let's take a look at the default implementation of the a screen `SimpleScreen`. A `SimpleScreen` requires an instance of `Content` and a viewport. 
+```java
+new SimpleScreen(YourContent, viewport);
+```
+There are very much two interesting things about screens in gdx-surface you should know:
+1. Every screen can have its own viewport and will manage this viewport automatically. 
+2. A screen can have two different types of transitions: In- and Out-Transitions. Transitions are obviously animations which will get activated when the screen switches. The existing transitions are completely content-independent.
+
