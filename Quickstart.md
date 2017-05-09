@@ -62,7 +62,3 @@ public class YourApp extends BaseApplication {
 
 }
 ```
-
-# ResourceHandler
-
-# Screens and Contents
