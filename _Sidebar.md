@@ -6,4 +6,4 @@
 * **[Content](https://github.com/VeryGame/gdx-surface/wiki/Content)**
   * **[StageContent](https://github.com/VeryGame/gdx-surface/wiki/StageContent)**
 * **[Event](https://github.com/VeryGame/gdx-surface/wiki/Event)**
-* **[Resource Management](https://github.com/VeryGame/gdx-surface/wiki/ResourceHandler)
+* **[Resource Management](https://github.com/VeryGame/gdx-surface/wiki/ResourceHandler)**
