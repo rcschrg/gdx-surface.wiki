@@ -1,4 +1,4 @@
-The interface `Content` might be the most interesting class for you. Most of the things which will be displayed at some time have to be be in an implementation of `Content`. Lets take a short look at a raw implementation:
+The interface `Content` might be the most interesting class for you. Most of the things which will get displayed at some time have to be in an implementation of `Content`. Lets take a short look at a raw implementation:
 ```java    
 class Co implements Content {
    
