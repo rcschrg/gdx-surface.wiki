@@ -1,4 +1,4 @@
-A Screen is meant to portray a specific state of the app. For example the options menu is a screen. But technically the class `Screen` acts much more like a intermediary between the actual app and the content. As a result the `Content` class is very much independent from the underlying layers. 
+A Screen is meant to portray a specific visual state of the app. For example the options menu is a screen. But technically the class `Screen` acts much more like a intermediary between the actual app and the content. As a result the `Content` class is very much independent from the underlying layers. 
 Let's take a look at the default implementation of the a screen `SimpleScreen`. A `SimpleScreen` requires an instance of `Content` and a viewport. 
 ```java
 new SimpleScreen(YourContent, viewport);
