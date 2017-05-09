@@ -1,4 +1,4 @@
-While implementing the `Content` interface might be pretty exhausting, because you have to render everything by yourself, there is a very neat alternative for creating user interfaces (similar approach will exist for the game itself too): `StageContent`. The `StageContent` provides a very comfortable way to create an UI with simply writing some xml's. Let's start with a minimal example:
+While implementing the `Content` interface might be pretty exhausting, because you have to render everything by yourself, there is a very neat alternative for creating user interfaces (similar approach will exist for the game itself too): `StageContent`. The `StageContent` provides a very comfortable way to create an UI simply with writing some xml's. Let's start with a minimal example:
 ```java
 public class NiceUiContent extends StageContent {
 
