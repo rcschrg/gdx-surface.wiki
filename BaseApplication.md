@@ -1,4 +1,4 @@
-The `BaseApplication` is the entry-point of the framework. Every game should have a class extending it. Basically it's a implementation of libgdx's `ApplicationListener`. Here is a minimal example:
+The `BaseApplication` is the entry-point of the framework. Every game should have a class extending it. Basically it's an implementation of libgdx's `ApplicationListener`. Here is a minimal example:
 ```java
 public class YourApp extends BaseApplication {
 
