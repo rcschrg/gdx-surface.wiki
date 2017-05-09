@@ -41,7 +41,7 @@ In the following section we will explain the important methods of BaseApplicatio
 * (createViewport) In this method you can create the [viewport](https://github.com/libgdx/libgdx/wiki/Viewports) of your game. This viewport will automatically applied and passed to your contents, you don't really have to deal with it after creating it.
 * (loadResources) Here you should load your resources with your `ResourceHandler`. We will describe the `ResourceHandler` at a later point. 
 * (createScreens) At this point you can create your screens and contents (for further information look at the screen/content section). The return value of this method determines the start-screen.
-* (createLoadingScreen) Here you can create the loading screen analogous to loadResources().
-* (add) After creating a screen you can add the screen with this method to the app.
+* (createLoadingScreen) Here you can create the loading screen analogous to createScreens().
+* (add) After creating a screen you can add it with this method to the app.
 * (isDebug) If it returns true the fps will be drawn on the screen.
 * (resize/resume/pause/dispose) Analogous to the libgdx methods ([life-cycle](https://github.com/libgdx/libgdx/wiki/The-life-cycle)).
