@@ -5,5 +5,5 @@ new SimpleScreen(viewport, yourContent);
 ```
 There are very much two interesting things about screens in gdx-surface:
 1. Every screen can have its own viewport and will manage this viewport automatically. 
-2. A screen can have two different types of transitions: in- and out-transitions. Transitions are obviously animations which will get activated when the screen switches. The existing transitions are completely content-independent. If you want to have content dependent transitions you should use `StageContent`.
+2. A screen can have two different types of transitions: in- and out-transitions. Transitions are animations which will get activated when the screen switches. The existing transitions are completely content-independent. If you want to have content dependent transitions you should use `StageContent`.
 
